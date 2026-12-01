@@ -2391,14 +2391,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
 "pick": "2",
-"pick_prob": 43.7,
+"pick_prob": 43.8,
 "dc": "X2",
 "score": "0-1",
 "conf": 3,
 "prob": [
 28.7,
-27.7,
-43.7
+27.5,
+43.8
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2433,14 +2433,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
 "pick": "2",
-"pick_prob": 54.1,
+"pick_prob": 54.2,
 "dc": "X2",
 "score": "0-1",
 "conf": 5,
 "prob": [
 19.7,
-26.3,
-54.1
+26.1,
+54.2
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2496,14 +2496,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
 "pick": "1",
-"pick_prob": 41.6,
+"pick_prob": 41.8,
 "dc": "1X",
 "score": "1-0",
 "conf": 2,
 "prob": [
-41.6,
+41.8,
 27.7,
-30.7
+30.5
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2538,14 +2538,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
 "pick": "2",
-"pick_prob": 43.7,
+"pick_prob": 43.8,
 "dc": "X2",
 "score": "0-1",
 "conf": 3,
 "prob": [
 28.7,
-27.7,
-43.7
+27.5,
+43.8
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2559,14 +2559,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
 "pick": "2",
-"pick_prob": 47.3,
+"pick_prob": 47.4,
 "dc": "X2",
 "score": "0-1",
 "conf": 4,
 "prob": [
-25.7,
+25.5,
 27.1,
-47.3
+47.4
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2586,8 +2586,8 @@
 "conf": 4,
 "prob": [
 51.6,
-24.6,
-23.9
+24.7,
+23.7
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2622,14 +2622,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
 "pick": "2",
-"pick_prob": 43.1,
+"pick_prob": 43.3,
 "dc": "X2",
 "score": "0-1",
 "conf": 3,
 "prob": [
-30.2,
+30.0,
 26.7,
-43.1
+43.3
 ],
 "created": "2026-11-18T23:35+00:00"
 },
