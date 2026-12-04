@@ -2349,14 +2349,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
 "pick": "1",
-"pick_prob": 55.4,
+"pick_prob": 54.8,
 "dc": "1X",
 "score": "1-0",
 "conf": 5,
 "prob": [
-55.4,
-24.4,
-20.2
+54.8,
+24.0,
+21.2
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2412,14 +2412,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
 "pick": "1",
-"pick_prob": 47.4,
+"pick_prob": 44.1,
 "dc": "1X",
 "score": "1-0",
-"conf": 4,
+"conf": 3,
 "prob": [
-47.4,
-27.9,
-24.7
+44.1,
+27.7,
+28.2
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2475,13 +2475,13 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
 "pick": "1",
-"pick_prob": 76.8,
+"pick_prob": 77.0,
 "dc": "1X",
 "score": "2-0",
 "conf": 10,
 "prob": [
-76.8,
-16.9,
+77.0,
+16.8,
 6.2
 ],
 "created": "2026-11-17T23:35+00:00"
@@ -2517,14 +2517,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
 "pick": "2",
-"pick_prob": 37.0,
+"pick_prob": 37.2,
 "dc": "X2",
 "score": "0-1",
 "conf": 1,
 "prob": [
-35.0,
+34.8,
 28.0,
-37.0
+37.2
 ],
 "created": "2026-11-17T23:35+00:00"
 },
@@ -2586,8 +2586,8 @@
 "conf": 4,
 "prob": [
 47.9,
-26.9,
-25.2
+27.0,
+25.0
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2601,14 +2601,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
 "pick": "2",
-"pick_prob": 37.0,
+"pick_prob": 37.2,
 "dc": "X2",
 "score": "0-1",
 "conf": 1,
 "prob": [
-35.0,
+34.8,
 28.0,
-37.0
+37.2
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2648,7 +2648,7 @@
 "score": "0-1",
 "conf": 4,
 "prob": [
-21.4,
+21.5,
 27.0,
 51.6
 ],
