@@ -2664,14 +2664,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
 "pick": "1",
-"pick_prob": 47.4,
+"pick_prob": 47.6,
 "dc": "1X",
 "score": "1-0",
 "conf": 4,
 "prob": [
-47.4,
+47.6,
 27.5,
-25.0
+24.9
 ],
 "created": "2026-11-18T23:35+00:00"
 },
