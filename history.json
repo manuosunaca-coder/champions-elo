@@ -2358,7 +2358,12 @@
 23.8,
 18.9
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "3-2",
+"result": "1",
+"win": true,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915372",
@@ -2379,7 +2384,12 @@
 16.8,
 8.3
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "4-2",
+"result": "1",
+"win": true,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915289",
@@ -2400,7 +2410,12 @@
 27.5,
 44.1
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "3-3",
+"result": "X",
+"win": false,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915288",
@@ -2421,7 +2436,12 @@
 28.0,
 28.4
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "0-0",
+"result": "X",
+"win": false,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915286",
@@ -2442,7 +2462,12 @@
 26.9,
 54.0
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "1-1",
+"result": "X",
+"win": false,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915285",
@@ -2463,7 +2488,12 @@
 20.5,
 16.9
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "2-1",
+"result": "1",
+"win": true,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915284",
@@ -2484,7 +2514,12 @@
 16.7,
 6.1
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "3-5",
+"result": "2",
+"win": false,
+"dc_win": false,
+"exact": false
 },
 {
 "id": "401915371",
@@ -2505,7 +2540,12 @@
 26.7,
 30.4
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "1-1",
+"result": "X",
+"win": false,
+"dc_win": true,
+"exact": false
 },
 {
 "id": "401915287",
@@ -2526,7 +2566,12 @@
 26.7,
 38.3
 ],
-"created": "2026-11-17T23:35+00:00"
+"created": "2026-11-17T23:35+00:00",
+"final": "2-1",
+"result": "1",
+"win": false,
+"dc_win": false,
+"exact": false
 },
 {
 "id": "401915283",
@@ -2627,8 +2672,8 @@
 "score": "0-1",
 "conf": 2,
 "prob": [
-35.6,
-25.7,
+35.8,
+25.6,
 38.6
 ],
 "created": "2026-11-18T23:35+00:00"
@@ -2643,14 +2688,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
 "pick": "2",
-"pick_prob": 54.4,
+"pick_prob": 54.3,
 "dc": "X2",
 "score": "0-1",
 "conf": 5,
 "prob": [
 19.4,
-26.2,
-54.4
+26.3,
+54.3
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2664,14 +2709,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
 "pick": "1",
-"pick_prob": 47.9,
+"pick_prob": 47.8,
 "dc": "1X",
 "score": "1-0",
 "conf": 4,
 "prob": [
-47.9,
+47.8,
 27.4,
-24.7
+24.9
 ],
 "created": "2026-11-18T23:35+00:00"
 },
@@ -2691,8 +2736,8 @@
 "conf": 2,
 "prob": [
 41.6,
-25.0,
-33.3
+25.2,
+33.2
 ],
 "created": "2026-11-18T23:35+00:00"
 },
