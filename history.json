@@ -2806,5 +2806,194 @@
 "win": false,
 "dc_win": false,
 "exact": false
+},
+{
+"id": "401915364",
+"date": "2027-01-19T17:45Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Bodø/Glimt",
+"a": "Atlético de Madrid",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+"pick": "1",
+"pick_prob": 37.5,
+"dc": "1X",
+"score": "1-0",
+"conf": 1,
+"prob": [
+37.5,
+29.7,
+32.8
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915363",
+"date": "2027-01-19T17:45Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Galatasaray",
+"a": "Feyenoord Rotterdam",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+"pick": "1",
+"pick_prob": 73.9,
+"dc": "1X",
+"score": "2-0",
+"conf": 9,
+"prob": [
+73.9,
+17.4,
+8.8
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915362",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "AEK Atenas",
+"a": "AS Roma",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+"pick": "2",
+"pick_prob": 42.4,
+"dc": "X2",
+"score": "0-1",
+"conf": 2,
+"prob": [
+31.5,
+26.0,
+42.4
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915279",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Aston Villa",
+"a": "Borussia Dortmund",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+"pick": "1",
+"pick_prob": 47.6,
+"dc": "1X",
+"score": "1-0",
+"conf": 4,
+"prob": [
+47.6,
+27.7,
+24.7
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915278",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Oporto",
+"a": "Slavia de Praga",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+"pick": "1",
+"pick_prob": 85.9,
+"dc": "1X",
+"score": "2-0",
+"conf": 10,
+"prob": [
+85.9,
+10.1,
+4.0
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915360",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Inter de Milán",
+"a": "Liverpool",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+"pick": "1",
+"pick_prob": 48.6,
+"dc": "1X",
+"score": "1-0",
+"conf": 4,
+"prob": [
+48.6,
+25.9,
+25.5
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915361",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Lille",
+"a": "Slovan Bratislava",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+"pick": "1",
+"pick_prob": 79.8,
+"dc": "1X",
+"score": "2-0",
+"conf": 10,
+"prob": [
+79.8,
+14.1,
+6.1
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915280",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Real Madrid",
+"a": "LASK Linz",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+"pick": "1",
+"pick_prob": 83.5,
+"dc": "1X",
+"score": "2-0",
+"conf": 10,
+"prob": [
+83.5,
+12.0,
+4.5
+],
+"created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915359",
+"date": "2027-01-19T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Stuttgart",
+"a": "Brujas",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+"pick": "2",
+"pick_prob": 44.5,
+"dc": "X2",
+"score": "0-1",
+"conf": 3,
+"prob": [
+27.9,
+27.7,
+44.5
+],
+"created": "2026-12-29T21:51+00:00"
 }
 ]
