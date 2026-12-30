@@ -2880,14 +2880,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
 "pick": "1",
-"pick_prob": 47.6,
+"pick_prob": 42.6,
 "dc": "1X",
 "score": "1-0",
-"conf": 4,
+"conf": 2,
 "prob": [
-47.6,
+42.6,
 27.7,
-24.7
+29.7
 ],
 "created": "2026-12-29T21:51+00:00"
 },
@@ -2922,14 +2922,14 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
 "pick": "1",
-"pick_prob": 48.6,
+"pick_prob": 48.1,
 "dc": "1X",
 "score": "1-0",
 "conf": 4,
 "prob": [
-48.6,
-25.9,
-25.5
+48.1,
+26.9,
+25.0
 ],
 "created": "2026-12-29T21:51+00:00"
 },
@@ -2949,7 +2949,7 @@
 "conf": 10,
 "prob": [
 79.8,
-14.1,
+14.0,
 6.1
 ],
 "created": "2026-12-29T21:51+00:00"
@@ -2985,15 +2985,204 @@
 "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
 "al": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
 "pick": "2",
-"pick_prob": 44.5,
+"pick_prob": 44.3,
 "dc": "X2",
 "score": "0-1",
 "conf": 3,
 "prob": [
 27.9,
-27.7,
-44.5
+27.8,
+44.3
 ],
 "created": "2026-12-29T21:51+00:00"
+},
+{
+"id": "401915277",
+"date": "2027-01-20T17:45Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Fenerbahçe",
+"a": "Villarreal",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+"pick": "1",
+"pick_prob": 43.9,
+"dc": "1X",
+"score": "1-0",
+"conf": 3,
+"prob": [
+43.9,
+27.9,
+28.2
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915358",
+"date": "2027-01-20T17:45Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Sabah FK",
+"a": "Nápoles",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+"pick": "2",
+"pick_prob": 61.3,
+"dc": "X2",
+"score": "0-1",
+"conf": 7,
+"prob": [
+16.3,
+22.4,
+61.3
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915273",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Como",
+"a": "PSG",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+"pick": "2",
+"pick_prob": 52.2,
+"dc": "X2",
+"score": "0-1",
+"conf": 5,
+"prob": [
+20.5,
+27.3,
+52.2
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915274",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Lens",
+"a": "Manchester City",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+"pick": "2",
+"pick_prob": 55.4,
+"dc": "X2",
+"score": "0-1",
+"conf": 5,
+"prob": [
+19.4,
+25.2,
+55.4
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915357",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Manchester United",
+"a": "Bayern Múnich",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+"pick": "2",
+"pick_prob": 53.5,
+"dc": "X2",
+"score": "0-1",
+"conf": 5,
+"prob": [
+19.0,
+27.5,
+53.5
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915276",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "RB Leipzig",
+"a": "Shakhtar",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+"pick": "1",
+"pick_prob": 60.8,
+"dc": "1X",
+"score": "1-0",
+"conf": 7,
+"prob": [
+60.8,
+22.7,
+16.6
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915275",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Betis",
+"a": "Arsenal",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+"pick": "2",
+"pick_prob": 56.9,
+"dc": "X2",
+"score": "0-1",
+"conf": 6,
+"prob": [
+19.1,
+24.0,
+56.9
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915356",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Sporting de Portugal",
+"a": "Barcelona",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+"pick": "2",
+"pick_prob": 54.6,
+"dc": "X2",
+"score": "0-1",
+"conf": 5,
+"prob": [
+18.8,
+26.5,
+54.6
+],
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"id": "401915272",
+"date": "2027-01-20T20:00Z",
+"round": "Fase liga",
+"md": 7,
+"h": "Viking FK",
+"a": "PSV",
+"hl": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+"al": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+"pick": "2",
+"pick_prob": 36.7,
+"dc": "X2",
+"score": "0-1",
+"conf": 1,
+"prob": [
+34.2,
+29.2,
+36.7
+],
+"created": "2026-12-30T23:21+00:00"
 }
 ]
